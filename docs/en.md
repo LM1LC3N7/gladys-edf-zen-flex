@@ -110,3 +110,5 @@ the days stay in memory and the first reading waits 10 minutes after the start.
 The `zen-flex` key belongs to the first installed integration that declares it. If another integration already
 provides it, Gladys refuses this one (the status says so): the template then reads the values of the other
 integration, and the scene trigger still works.
+
+EDF and its logo are trademarks of Électricité de France. This integration is unofficial and is not affiliated with, endorsed or sponsored by Électricité de France.

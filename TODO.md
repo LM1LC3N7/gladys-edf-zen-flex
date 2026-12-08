@@ -90,3 +90,4 @@
 - **Prices**: EDF grid "Zen Week-End" of 2026-09-15 (TTC), Flex option, the
   same kWh prices for every power; the subscription as a number input with
   the grid by power in its description (a select cannot set a fixed amount).
+- 2026-12-08 — Logo: forbidden; https://www.edf.fr/mentions-legales ('Propriété intellectuelle': the trademarks and logos of EDF are registered marks, reproduction without written authorization forbidden); holder Électricité de France (société anonyme) read on the same page.

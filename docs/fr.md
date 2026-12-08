@@ -113,3 +113,5 @@ le démarrage.
 La clé `zen-flex` appartient à la première intégration installée qui la déclare. Si une autre intégration la
 fournit déjà, Gladys refuse celle-ci (le statut le dit) : le modèle lit alors les valeurs de l’autre intégration,
 et le déclencheur de scène fonctionne quand même.
+
+EDF et son logo sont des marques de Électricité de France. Cette intégration est non officielle, sans lien avec Électricité de France ni approuvée par Électricité de France.

@@ -54,3 +54,5 @@ the price grid of the "Zen Week-End" offer applicable from 15 September 2026 to 
 (<https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/grille-prix-zen-week-end.pdf>) and the
 general terms of the offer (Flex option, sections IV and V). They are facts restated, not copied documents.
 "EDF", "Zen Week-End" and "Zen Flex" are names of EDF SA; this integration is not affiliated with EDF.
+
+EDF and its logo are trademarks of Électricité de France. This integration is unofficial and is not affiliated with, endorsed or sponsored by Électricité de France.

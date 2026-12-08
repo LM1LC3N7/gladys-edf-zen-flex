@@ -86,3 +86,5 @@ manifest, rolls `CHANGELOG.md`, tags, builds the multi-arch image to GHCR and pu
 
 Apache-2.0 (`LICENSE`); the notice of the reference project is in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (both shipped in the Docker image).
+
+EDF and its logo are trademarks of Électricité de France. This integration is unofficial and is not affiliated with, endorsed or sponsored by Électricité de France.
